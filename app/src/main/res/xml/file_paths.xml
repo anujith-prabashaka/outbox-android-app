@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Saved message photos -->
+    <files-path name="images" path="images/" />
+    <!-- Temporary file the camera app writes into -->
+    <cache-path name="camera" path="camera/" />
+</paths>

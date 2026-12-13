@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Outbox</string>
+
+    <!-- Splash -->
+    <string name="tagline">Write now. Send when you\'re ready.</string>
+    <string name="splash_footer">Offline-first · SQLite</string>
+
+    <!-- Sign in -->
+    <string name="welcome_back">Welcome back</string>
+    <string name="sign_in_sub">Sign in once. Outbox works offline after that.</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="hint_email">you@example.com</string>
+    <string name="forgot_password">Forgot password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="new_here">New here?</string>
+    <string name="create_an_account">Create an account</string>
+    <string name="err_login">Email or password is incorrect.</string>
+
+    <!-- Create account -->
+    <string name="create_account">Create account</string>
+    <string name="step_1">Step 1 of 2</string>
+    <string name="step_2">Step 2 of 2</string>
+    <string name="register_sub">Your messages are stored on this device under this account.</string>
+    <string name="label_name">Name</string>
+    <string name="hint_name">Your name</string>
+    <string name="label_confirm_password">Confirm password</string>
+    <string name="password_rule">At least 8 characters, with one number.</string>
+    <string name="next">Next</string>
+    <string name="already_registered">Already registered?</string>
+    <string name="recovery_sub">There\'s no email server behind this app. This answer is how you reset your password on this device.</string>
+    <string name="label_question">Security question</string>
+    <string name="label_answer">Your answer</string>
+    <string name="choose_question">Choose a question</string>
+    <string name="answer_note">You\'ll need this exact answer to reset your password.</string>
+    <string name="err_name">Enter your name.</string>
+    <string name="err_email">Enter a valid email address.</string>
+    <string name="err_email_taken">That email already has an account here.</string>
+    <string name="err_password_rule">Use at least 8 characters, with one number.</string>
+    <string name="err_password_match">Passwords don\'t match.</string>
+    <string name="err_question">Choose a security question.</string>
+    <string name="err_answer">Enter an answer.</string>
+    <string-array name="security_questions">
+        <item>What was your first school?</item>
+        <item>What is your mother\'s maiden name?</item>
+        <item>What was the name of your first pet?</item>
+        <item>In which town were you born?</item>
+        <item>What is your favourite book?</item>
+    </string-array>
+
+    <!-- Reset password -->
+    <string name="reset_password">Reset password</string>
+    <string name="reset_sub">Enter the email you registered with on this device.</string>
+    <string name="continue_label">Continue</string>
+    <string name="err_no_account">No account with that email on this device.</string>
+    <string name="answer_to_continue">Answer this to continue</string>
+    <string name="label_new_password">New password</string>
+    <string name="label_confirm_new_password">Confirm new password</string>
+    <string name="err_answer_wrong">That answer doesn\'t match.</string>
+
+    <!-- Message list -->
+    <string name="search">Search</string>
+    <string name="more_options">More options</string>
+    <string name="counts">%1$d in outbox · %2$d published</string>
+    <string name="all_published">All %1$d published</string>
+    <string name="tap_to_select">Tap to add or remove</string>
+    <string name="selected_count">%1$d selected</string>
+    <string name="select_all">All</string>
+    <string name="select_none">None</string>
+    <string name="status_outbox">In outbox</string>
+    <string name="status_published">Published</string>
+    <string name="empty_title">Nothing in the outbox</string>
+    <string name="empty_body">Messages stay on this device until you send them. Start one — no connection needed.</string>
+    <string name="write_a_message">Write a message</string>
+    <string name="new_message">New message</string>
+    <string name="menu_select">Select messages</string>
+    <string name="menu_account">Account</string>
+    <string name="menu_sign_out">Sign out</string>
+    <string name="share_one_only">Share works on one message</string>
+    <string name="action_upload_n">Upload %1$d</string>
+    <string name="action_delete_n">Delete %1$d</string>
+
+    <!-- Compose -->
+    <string name="edit_message">Edit message</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="hint_title">Title</string>
+    <string name="hint_body">Start writing. Nothing leaves this device until you send it.</string>
+    <string name="add_photo">Add photo</string>
+    <string name="replace_photo">Replace photo</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="word_count">%1$d words</string>
+    <string name="word_count_one">1 word</string>
+    <string name="footer_outbox">Saved %1$s · in outbox</string>
+    <string name="footer_published">Published %1$s · saving changes moves it back to outbox</string>
+    <string name="source_camera">Camera</string>
+    <string name="source_gallery">Gallery</string>
+
+    <!-- Photo sheet -->
+    <string name="sheet_photo_title">Add a photo</string>
+    <string name="sheet_photo_sub">Stored on this device with the message.</string>
+    <string name="take_photo">Take a photo</string>
+    <string name="take_photo_sub">Opens the camera</string>
+    <string name="choose_gallery">Choose from gallery</string>
+    <string name="choose_gallery_sub">Pick an existing image</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Detail -->
+    <string name="share">Share</string>
+    <string name="edit">Edit</string>
+    <string name="upload">Upload</string>
+    <string name="open_online">Open online</string>
+    <string name="delete">Delete</string>
+    <string name="meta_published">Published %1$s</string>
+    <string name="meta_saved">In outbox · saved %1$s</string>
+    <string name="view_on_blogger">View on Blogger ↗</string>
+    <string name="not_uploaded">Not uploaded yet</string>
+    <string name="photo">Photo</string>
+
+    <!-- Image viewer -->
+    <string name="replace">Replace</string>
+    <string name="remove">Remove</string>
+
+    <!-- Share -->
+    <string name="share_chooser">Share message</string>
+    <string name="no_share_app">No app on this phone can share this.</string>
+
+    <!-- Search -->
+    <string name="hint_search">Search messages</string>
+    <string name="clear_search">Clear search</string>
+    <string name="all_messages">All %1$d messages</string>
+    <string name="matches">%1$d matches in title and text</string>
+    <string name="one_match">1 match in title and text</string>
+    <string name="no_matches">No matches</string>
+    <string name="nothing_matched">Nothing matched \"%1$s\"</string>
+    <string name="search_explain">Search looks inside the title and the text of every message on this device.</string>
+    <string name="clear_to_see_all">Clear to see all %1$d messages</string>
+
+    <!-- Dialogs -->
+    <string name="delete_one_title">Delete this message?</string>
+    <string name="delete_one_body">It will be removed from this device with its photo. This can\'t be undone.</string>
+    <string name="delete_many_title">Delete %1$d messages?</string>
+    <string name="delete_many_body">They will be removed from this device along with their photos. Anything already uploaded stays online.</string>
+    <string name="discard_title">Discard this message?</string>
+    <string name="discard_body_new">What you\'ve written will be lost. Nothing has been saved yet.</string>
+    <string name="discard_body_edit">Your changes will be lost. The saved version stays as it was.</string>
+    <string name="discard_changes_title">Discard changes?</string>
+    <string name="keep_editing">Keep editing</string>
+    <string name="discard">Discard</string>
+    <string name="sign_out_title">Sign out?</string>
+    <string name="sign_out_body">Your messages stay on this device and come back when you sign in with the same account.</string>
+
+    <!-- Account -->
+    <string name="account">Account</string>
+    <string name="upload_account">Upload account</string>
+    <string name="blogger">Blogger</string>
+    <string name="not_connected">Not connected</string>
+    <string name="connect">Connect</string>
+    <string name="on_this_device">On this device</string>
+    <string name="local_storage">Local storage</string>
+    <string name="storage_line">%1$d messages · %2$d photos · %3$s</string>
+    <string name="change_password">Change password</string>
+    <string name="sign_out_sub">Messages stay on this device</string>
+    <string name="change_password_sub">You\'ll stay signed in on this device.</string>
+    <string name="label_current_password">Current password</string>
+    <string name="err_current_password">Current password is wrong.</string>
+
+    <!-- Snackbars -->
+    <string name="snack_saved">Saved to Outbox</string>
+    <string name="snack_changes_saved">Changes saved</string>
+    <string name="snack_moved_to_outbox">Changes saved · moved to Outbox</string>
+    <string name="snack_deleted_one">Message deleted</string>
+    <string name="snack_password_reset">Password reset. Sign in again.</string>
+    <string name="snack_password_changed">Password changed</string>
+    <string name="snack_account_created">Account created</string>
+    <string name="snack_bad_image">Couldn\'t read that image</string>
+    <string name="snack_no_camera">No camera app found on this phone</string>
+
+    <plurals name="snack_deleted_many">
+        <item quantity="one">%d message deleted</item>
+        <item quantity="other">%d messages deleted</item>
+    </plurals>
+    <!-- Upload (18, 18b, 18c, 19, 20, 24, 25) -->
+    <plurals name="upload_title">
+        <item quantity="one">Upload %d message</item>
+        <item quantity="other">Upload %d messages</item>
+    </plurals>
+    <string name="upload_sub">They go out as written, with their photos. Editing later moves a message back to Outbox.</string>
+    <string name="upload_now">Upload now</string>
+    <string name="upload_note_ready">Messages stay on this device too</string>
+    <string name="connect_title">Connect your Blogger account</string>
+    <string name="connect_sub">Outbox needs permission to post to your blog. Your messages stay on this device until you upload.</string>
+    <string name="connect_blogger">Connect Blogger</string>
+    <string name="connect_note">Opens the Google account picker</string>
+    <string name="required">Required</string>
+    <string name="offline_title">You\'re offline</string>
+    <string name="offline_sub">Messages stay safe in Outbox.</string>
+    <string name="offline_upload_sub">They\'ll go out when you\'re back online.</string>
+    <string name="offline_note">Waiting for a connection</string>
+    <string name="blog_connected">%1$s · connected</string>
+    <string name="uploading_title">Uploading to Blogger</string>
+    <string name="uploading_progress">Message %1$d of %2$d · keep the app open</string>
+    <string name="uploading_note">Messages already sent stay published.</string>
+    <string name="stop_after">Stop after this one</string>
+    <string name="choose_blog_title">Choose a blog</string>
+    <string name="choose_blog_sub">This Google account owns more than one. You can change it later in Account.</string>
+    <string name="use_this_blog">Use this blog</string>
+    <string name="view">View</string>
+    <string name="retry">Retry</string>
+    <string name="failed_title">%1$d of %2$d uploaded</string>
+    <string name="failed_one">\"%1$s\" didn\'t go — %2$s. It\'s still in your Outbox, with nothing lost.</string>
+    <string name="failed_many">%1$d messages didn\'t go — %2$s. They\'re still in your Outbox, with nothing lost.</string>
+    <string name="snack_stopped">%1$d uploaded · %2$d still in Outbox</string>
+    <string name="snack_blogger_connected">Blogger connected</string>
+    <string name="snack_blogger_unlinked">Blogger unlinked</string>
+    <string name="snack_no_blog">This Google account has no blog yet. Create one at blogger.com first.</string>
+    <string name="unlink">Unlink</string>
+    <string name="unlink_title">Unlink Blogger?</string>
+    <string name="unlink_body">Published posts stay online. You\'ll need to connect again before the next upload.</string>
+    <string name="changes_not_uploaded">Changes not uploaded yet</string>
+    <plurals name="snack_uploaded">
+        <item quantity="one">%d message uploaded</item>
+        <item quantity="other">%d messages uploaded</item>
+    </plurals>
+</resources>

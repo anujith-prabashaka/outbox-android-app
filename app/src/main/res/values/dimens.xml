@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="side">18dp</dimen>
+    <dimen name="app_bar">64dp</dimen>
+    <dimen name="action_bar">66dp</dimen>
+</resources>

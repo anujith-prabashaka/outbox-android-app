@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark screens -->
+    <color name="ink">#0E0D0C</color>
+    <color name="surface">#191614</color>
+    <color name="surface_hi">#221E1B</color>
+    <color name="paper">#EFE9DD</color>
+    <color name="paper_dim">#A2998B</color>
+    <color name="paper_mute">#8A8073</color>
+    <color name="seal">#8C2F2A</color>
+    <color name="seal_hi">#D4756A</color>
+    <color name="brass">#B08D57</color>
+    <color name="err">#E08C7E</color>
+    <color name="ok">#9DBF9B</color>
+
+    <!-- Compose screen (paper background) -->
+    <color name="paper_ink">#17130F</color>
+    <color name="paper_line">#2A241D</color>
+    <color name="paper_sub">#6B6053</color>
+    <color name="paper_hair">#D9D1C2</color>
+    <color name="paper_brass">#7A5C33</color>
+    <color name="disabled">#A99C89</color>
+
+    <!-- Small helpers -->
+    <color name="selected_bar">#1E1412</color>
+    <color name="danger_bg">#2A1614</color>
+    <color name="highlight">#618C2F2A</color>
+    <color name="hairline">#14EFE9DD</color>
+    <color name="scrim">#B30E0D0C</color>
+</resources>
